@@ -1,0 +1,4 @@
+interface:
+  display_name: "163 + 微信小程序注册"
+  short_description: "自动执行 163 邮箱注册、邮件取码与微信小程序注册全流程"
+  default_prompt: "Use $signup-163-wechat-miniapp to automate 163 邮箱注册、收取邮件验证码并继续微信小程序注册，只在短信验证码或图形验证码时停下来让我介入。"
